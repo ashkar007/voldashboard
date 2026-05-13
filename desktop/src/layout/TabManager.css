@@ -1,0 +1,92 @@
+.tab-manager-container {
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+.welcome-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--text-secondary);
+  background: transparent;
+}
+
+.welcome-panel h1 {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.welcome-panel p {
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+
+/* FlexLayout Premium Overrides */
+.flexlayout__layout {
+  background-color: transparent !important;
+}
+
+.flexlayout__tabset {
+  background-color: var(--bg-panel) !important;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 8px;
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--border-color);
+}
+
+.flexlayout__tabset_header {
+  background-color: transparent !important;
+  border-bottom: 1px solid var(--border-color);
+  padding: 4px 8px 0 8px !important;
+}
+
+.flexlayout__tab {
+  background-color: transparent !important;
+}
+
+.flexlayout__tab_button {
+  background-color: transparent !important;
+  color: var(--text-secondary) !important;
+  border-radius: 8px 8px 0 0;
+  margin-right: 4px;
+  padding: 8px 16px !important;
+  transition: all var(--transition-fast) !important;
+  font-weight: 500;
+}
+
+.flexlayout__tab_button:hover {
+  background-color: var(--bg-hover) !important;
+  color: var(--text-primary) !important;
+}
+
+.flexlayout__tab_button--selected {
+  background-color: var(--bg-panel) !important;
+  color: var(--color-primary-light) !important;
+  border-bottom: 2px solid var(--color-primary-base) !important;
+}
+
+.flexlayout__border_bottom {
+  background-color: transparent !important;
+}
+
+.flexlayout__splitter {
+  background-color: transparent !important;
+  transition: background-color var(--transition-fast);
+}
+
+.flexlayout__splitter:hover {
+  background-color: var(--color-primary-base) !important;
+  opacity: 0.5;
+}
